@@ -1,32 +1,33 @@
 
-# Planning:
+# Planning
 * Version 0.1 to be released on April 14.
 * Version 1.0 to released on January 2nd 2024.
 * Jan-March 2024 restructuring
 
-
-End of April:
+# End of April
 * Material list complete.
 * BREP's working.
-* SVG-files:
+* SVG-files.
 
 
 # To do lists: 
 
 Joas
+* Python on website with building.py and Speckle.
 
-Piet
+**Piet**
 -Libraries
 
 
 
-Maarten
--Solid translate.
--Solid rotate.
--Classes zoveel mogelijk met 'None' maken.
--Frame connection
-	-intersect rechte lijnen 
-	
+**Maarten**
+* Solid translate.
+* Solid rotate.
+* Classes zoveel mogelijk met 'None' maken.
+* Frame connection
+** Intersect rechte lijnen 
+* POC Wood Framing
+
 Jonathan
 -BREP --> werkend te krijgen.
 -Post maken 3BM Labs.
@@ -45,7 +46,6 @@ To do:
 
 
 
-
 To do in versie 1.0:
 -Documentatie automatiseren via documentatie tussen de classes(zie FreeCAD)
 -Curved frame.
@@ -57,7 +57,14 @@ Afspraken:
 -Tot versie 1 gaan we niet geen gekromde lijnen voorzien in de geometrische functies.
 
 
-Projecten voor klanten:
+Projects:
+* Struct4U API 
+* Wood framing generator online
+* Prefab vloer
+* 
+
+
+
 Mei beginnen met banenprogramma
 
 PDF lezen & schrijven 
