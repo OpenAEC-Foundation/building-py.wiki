@@ -1,4 +1,3 @@
-
 # Planning
 * Version 0.1 to be released on April 14.
 * Version 1.0 to released on January 2nd 2024.
@@ -9,64 +8,64 @@
 * BREP's working.
 * SVG-files.
 
-
 # To do lists: 
 
-Joas
+## Joas
 * Python on website with building.py and Speckle.
 
-**Piet**
+## Piet
 -Libraries
 
-
-
-**Maarten**
+## Maarten
 * Solid translate.
 * Solid rotate.
 * Classes zoveel mogelijk met 'None' maken.
-* Frame connection
-** Intersect rechte lijnen 
-* POC Wood Framing
+* Frame connection.
+** Intersect straight curves.
+* POC Wood Framing.
+* Solid/Void.
 
-Jonathan
--BREP --> werkend te krijgen.
--Post maken 3BM Labs.
--Surface algoritmes.
--PointatParameter.
-	Zowel voor Line als voor PolyCurve.
+##Jonathan
+* Create BREP.
+* All examples of Speckle on Github.
+* Post on LinkedIn.
+* Implementation of BREP in Solid.
+* Rewrite text with Point(building.py).
+* Playing with the classes.
+* Surface Algoritmes.
+* PointatParameter.
+** Both Line and PolyCurve.
 
-To do:
--Surface
-	-split
--Mark toevoegen 
+##To do
+* Surface.
+** Split.
+* Add **mark** to all classes and instances.
 
+# Functionality in version 0.x
+* Panels with edge modifier.
+* Frame with start-end modifier.
+* 3D component parametric.
+* POC with FreeCAD.
+* POC with Revit.
+* POC with Blender.
+* PDF workflow.
+* Library of Revit NL in Project Ocondat.
+* All hatch patterns in Open Hatch.
+* All structural functionality implemented.
 
+# To do in version 1.0
+* Automate creating of documentation using the FreeCAD method.
+* Curved frame.
+* Intersect on curve.
+* Curved panel.
 
+# Principles
+* Naming convention of classes and functions as much as possible as Dynamo.
+* Until version 1 no curved lines in geometric functions.
 
+# Projects
+* Struct4U API.
+* Wood framing generator online.
+* Prefab floor.
 
-
-
-To do in versie 1.0:
--Documentatie automatiseren via documentatie tussen de classes(zie FreeCAD)
--Curved frame.
--Intersect op curve.
--Curved panel.
-
-Afspraken:
--Naamgeving van de classes en functies zoveel als mogelijk conform Dynamo.
--Tot versie 1 gaan we niet geen gekromde lijnen voorzien in de geometrische functies.
-
-
-Projects:
-* Struct4U API 
-* Wood framing generator online
-* Prefab vloer
-* 
-
-
-
-Mei beginnen met banenprogramma
-
-PDF lezen & schrijven 
-Tekeningen
 
