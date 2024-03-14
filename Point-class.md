@@ -51,7 +51,10 @@ Returns:
 ```python
 
 ```
-
+point_1 = Point(100.23, 182, 19)
+point_2 = Point(81, 0.1, -901)
+distance = Point.distance(point_1, point_2) 
+# 938.0071443757771
 ---
 
 #### `deserialize(data)`
