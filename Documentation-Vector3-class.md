@@ -1,0 +1,161 @@
+## `Vector3` class
+
+Represents a 3D vector with x, y, and z coordinates.
+
+### Constructor
+
+#### `__init__(self, x, y, z)`
+
+Initializes a new Vector3 instance with the given x, y, and z coordinates.
+
+- `x` (float): X-coordinate of the vector.
+- `y` (float): Y-coordinate of the vector.
+- `z` (float): Z-coordinate of the vector.
+
+---
+
+## Methods
+
+- `sum(vector_1: Vector3, vector_2: Vector3) -> Vector3`: Adds two vectors element-wise.
+- `diff(vector_1: Vector3, vector_2: Vector3) -> Vector3`: Subtracts two vectors element-wise.
+- `scale(vector: Vector3, scalefactor: float) -> Vector3`: Scales a vector by a given factor.
+- `dot_product(vector_1: Vector3, vector_2: Vector3) -> float`: Computes the dot product of two vectors.
+- `cross_product(vector_1: Vector3, vector_2: Vector3) -> Vector3`: Computes the cross product of two vectors.
+- `normalize(vector: Vector3) -> Vector3`: Normalizes a vector (converts it to a unit vector).
+- `angle_between(vector_1: Vector3, vector_2: Vector3) -> float`: Computes the angle between two vectors in degrees.
+- `__str__(self) -> str`: Converts the vector to its string representation.
+
+### Documentation
+
+#### `sum(vector_1: Vector3, vector_2: Vector3) -> Vector3`
+
+Adds two vectors element-wise.
+
+#### Parameters:
+- `vector_1` (Vector3): First vector.
+- `vector_2` (Vector3): Second vector.
+
+Returns:
+(Vector3): Sum of the two input vectors.
+
+#### Example usage:
+
+```python
+
+```
+
+---
+
+#### `diff(vector_1: Vector3, vector_2: Vector3) -> Vector3`
+
+Subtracts two vectors element-wise.
+
+#### Parameters:
+- `vector_1` (Vector3): First vector.
+- `vector_2` (Vector3): Second vector.
+
+Returns:
+(Vector3): Difference of the two input vectors.
+
+---
+
+#### `scale(vector: Vector3, scalefactor: float) -> Vector3`
+
+Scales a vector by a given factor.
+
+#### Parameters:
+- `vector` (Vector3): The vector to be scaled.
+- `scalefactor` (float): The factor by which to scale the vector.
+
+Returns:
+(Vector3): Scaled vector.
+
+#### Example usage:
+
+```python
+
+```
+
+---
+
+#### `dot_product(vector_1: Vector3, vector_2: Vector3) -> float`
+
+Computes the dot product of two vectors.
+
+#### Parameters:
+- `vector_1` (Vector3): First vector.
+- `vector_2` (Vector3): Second vector.
+
+Returns:
+(float): Dot product of the two input vectors.
+
+---
+
+#### `cross_product(vector_1: Vector3, vector_2: Vector3) -> Vector3`
+
+Computes the cross product of two vectors.
+
+#### Parameters:
+- `vector_1` (Vector3): First vector.
+- `vector_2` (Vector3): Second vector.
+
+Returns:
+(Vector3): Cross product of the two input vectors.
+
+#### Example usage:
+
+```python
+
+```
+
+---
+
+#### `normalize(vector: Vector3) -> Vector3`
+
+Normalizes a vector (converts it to a unit vector).
+
+#### Parameters:
+- `vector` (Vector3): The vector to be normalized.
+
+Returns:
+(Vector3): Normalized vector.
+
+#### Example usage:
+
+```python
+
+```
+
+---
+
+#### `angle_between(vector_1: Vector3, vector_2: Vector3) -> float`
+
+Computes the angle between two vectors in degrees.
+
+#### Parameters:
+- `vector_1` (Vector3): First vector.
+- `vector_2` (Vector3): Second vector.
+
+Returns:
+(float): Angle between the two input vectors in degrees.
+
+#### Example usage:
+
+```python
+
+```
+
+---
+
+#### `__str__(self) -> str`
+
+Converts the vector to its string representation.
+
+Returns:
+(str): String representation of the vector.
+
+#### Example usage:
+
+```python
+
+```
