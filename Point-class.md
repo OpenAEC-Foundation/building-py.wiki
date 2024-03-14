@@ -146,7 +146,10 @@ Returns:
 #### Example usage:
 
 ```python
-
+point = Point(23, 1, 23)
+vector = Vector3(93, 0, -19)
+output = Point.translate(point, vector)
+# Point(X = 116.000, Y = 1.000, Z = 4.000)
 ```
 
 ---
@@ -165,7 +168,10 @@ Returns:
 #### Example usage:
 
 ```python
-
+point_1 = Point(100.23, 182, 19)
+point_2 = Point(81, 0.1, -901)
+output = Point.origin(point_1, point_2)
+# Point(X = 90.615, Y = 91.050, Z = -441.000)
 ```
 
 ---
