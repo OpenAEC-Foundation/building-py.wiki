@@ -49,10 +49,7 @@ Returns:
 #### Example usage:
 
 ```python
-point_1 = Point(100.23, 182, 19)
-point_2 = Point(81, 0.1, -901)
-distance = Point.distance(point_1, point_2) 
-# 938.0071443757771
+
 ```
 
 ---
@@ -83,12 +80,15 @@ Returns:
 #### Example usage:
 
 ```python
-
+point_1 = Point(100.23, 182, 19)
+point_2 = Point(81, 0.1, -901)
+output = Point.distance(point_1, point_2) 
+# 938.0071443757771
 ```
 
 ---
 
-#### `calculate_distance(points: list) -> float`
+#### `distance_list(points: list) -> float`
 
 Calculates distances between points in a list.
 
@@ -101,7 +101,11 @@ Returns:
 #### Example usage:
 
 ```python
-
+point_1 = Point(231, 13, 76)
+point_2 = Point(71, 12.3, -232)
+point_3 = Point(2, 71, -102)
+output = Point.distance_list([point_1, point_2, point_3])
+# [(<geometry.point.Point object at 0x00000226BD9CAB90>, <geometry.point.Point object at 0x00000226BA3BCFD0>, 158.45090722365714), (<geometry.point.Point object at 0x00000226BF20F710>, <geometry.point.Point object at 0x00000226BA3BCFD0>, 295.78539517697624), (<geometry.point.Point object at 0x00000226BF20F710>, <geometry.point.Point object at 0x00000226BD9CAB90>, 347.07994756251765)]
 ```
 
 ---
@@ -120,7 +124,10 @@ Returns:
 #### Example usage:
 
 ```python
-
+point_1 = Point(23, 1, 23)
+point_2 = Point(93, 0, -19)
+output = Point.difference(point_1, point_2)
+# Vector3(X = 70.000, Y = -1.000, Z = -42.000)
 ```
 
 ---
