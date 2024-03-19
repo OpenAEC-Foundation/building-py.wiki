@@ -189,17 +189,19 @@ Returns:
 #### Example usage:
 
 ```python
-
+point_1 = Point2D(19, 30)
+output = Point.point_2D_to_3D(point_1)
+# Point(X = 19.000, Y = 30.000, Z = 0.000)
 ```
 
 ---
 
-#### `to_vector(point_1) -> Vector3`
+#### `to_vector(point) -> Vector3`
 
 Converts the point to a Vector3 object.
 
 #### Parameters:
-- `point_1` (Point): Point to be converted.
+- `point` (Point): Point to be converted.
 
 Returns:
 (Vector3): Vector representation of the point.
@@ -207,7 +209,9 @@ Returns:
 #### Example usage:
 
 ```python
-
+point_1 = Point(9, 20, 10)
+output = Point.to_vector(point_1)
+# Vector3(X = 9.000, Y = 20.000, Z = 10.000)
 ```
 
 ---
@@ -226,7 +230,10 @@ Returns:
 #### Example usage:
 
 ```python
-
+point_1 = Point(23, 1, 23)
+point_2 = Point(93, 0, -19)
+output = Point.sum(point_1, point_2)
+# Point(X = 116.000, Y = 1.000, Z = 4.000)
 ```
 
 ---
@@ -245,7 +252,10 @@ Returns:
 #### Example usage:
 
 ```python
-
+point_1 = Point(100.23, 182, 19)
+point_2 = Point(81, 0.1, -901)
+output = Point.diff(point_1, point_2)
+# Point(X = 19.230, Y = 181.900, Z = 920.000)
 ```
 
 ---
