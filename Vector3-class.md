@@ -16,7 +16,7 @@ Initializes a new Vector3 instance with the given x, y, and z coordinates.
 
 - `sum(vector_1: Vector3, vector_2: Vector3) -> Vector3`: Adds two vectors element-wise.
 - `diff(vector_1: Vector3, vector_2: Vector3) -> Vector3`: Subtracts two vectors element-wise.
-- `scale(vector: Vector3, scalefactor: float) -> Vector3`: Scales a vector by a given factor.
+- `scale(vector: Vector3, scale_factor: float) -> Vector3`: Scales a vector by a given factor.
 - `dot_product(vector_1: Vector3, vector_2: Vector3) -> float`: Computes the dot product of two vectors.
 - `cross_product(vector_1: Vector3, vector_2: Vector3) -> Vector3`: Computes the cross product of two vectors.
 - `normalize(vector: Vector3) -> Vector3`: Normalizes a vector (converts it to a unit vector).
@@ -39,7 +39,10 @@ Returns:
 #### Example usage:
 
 ```python
-
+vector_1 = Vector3(19, 18, 17)
+vector_2 = Vector3(8, 17, 1)
+output = Vector3.sum(vector_1, vector_2)
+# Vector3(X = 27.000, Y = 35.000, Z = 18.000)
 ```
 
 ---
@@ -55,15 +58,24 @@ Subtracts two vectors element-wise.
 Returns:
 (Vector3): Difference of the two input vectors.
 
+#### Example usage:
+
+```python
+vector_1 = Vector3(1, 42, 9)
+vector_2 = Vector3(2, 32, 4)
+output = Vector3.diff(vector_1, vector_2)
+# Vector3(X = -1.000, Y = 10.000, Z = 5.000)
+```
+
 ---
 
-#### `scale(vector: Vector3, scalefactor: float) -> Vector3`
+#### `scale(vector: Vector3, scale_factor: float) -> Vector3`
 
 Scales a vector by a given factor.
 
 #### Parameters:
 - `vector` (Vector3): The vector to be scaled.
-- `scalefactor` (float): The factor by which to scale the vector.
+- `scale_factor` (float): The factor by which to scale the vector.
 
 Returns:
 (Vector3): Scaled vector.
@@ -71,7 +83,10 @@ Returns:
 #### Example usage:
 
 ```python
-
+vector_1 = Vector3(19, 18, 17)
+scale_f = 9
+output = Vector3.scale(vector_1, scale_f)
+# Vector3(X = 171.000, Y = 162.000, Z = 153.000)
 ```
 
 ---
@@ -86,6 +101,15 @@ Computes the dot product of two vectors.
 
 Returns:
 (float): Dot product of the two input vectors.
+
+#### Example usage:
+
+```python
+vector_1 = Vector3(19, 18, 17)
+vector_2 = Vector3(8, 17, 1)
+output = Vector3.dot_product(vector_1, vector_2)
+# 475
+```
 
 ---
 
@@ -103,7 +127,10 @@ Returns:
 #### Example usage:
 
 ```python
-
+vector_1 = Vector3(19, 18, 17)
+vector_2 = Vector3(8, 17, 1)
+output = Vector3.cross_product(vector_1, vector_2)
+# Vector3(X = -271.000, Y = 117.000, Z = 179.000)
 ```
 
 ---
@@ -121,7 +148,9 @@ Returns:
 #### Example usage:
 
 ```python
-
+vector_1 = Vector3(19, 18, 17)
+output = Vector3.normalize(vector_1)
+# Vector3(X = 0.609, Y = 0.577, Z = 0.545)
 ```
 
 ---
@@ -140,7 +169,10 @@ Returns:
 #### Example usage:
 
 ```python
-
+vector_1 = Vector3(19, 18, 17)
+vector_2 = Vector3(8, 17, 1)
+output = Vector3.angle_between(vector_1, vector_2)
+# 36.0081962646058
 ```
 
 ---
