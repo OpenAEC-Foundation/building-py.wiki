@@ -15,20 +15,20 @@ Initializes a new Point instance with the given x, y, and z coordinates.
 - `__str__(self) -> str`: Converts the point to its string representation.
 - `serialize()`: Serializes the point object.
 - `deserialize(data)`: Deserializes the point object from the provided data.
-- `distance(point_1, point_2) -> float`: Computes the Euclidean distance between two points.
-- `calculate_distance(points: list) -> float`: Calculates distances between points in a list.
-- `difference(point_1, point_2) -> Vector3`: Computes the difference between two points as a Vector3 object.
-- `translate(point, vector) -> Point`: Translates the point by a given vector.
-- `origin(point_1, point_2) -> Point`: Computes the midpoint between two points.
-- `point_2D_to_3D(point2D) -> Point`: Converts a 2D point to a 3D point with zero z-coordinate.
-- `to_vector(point_1) -> Vector3`: Converts the point to a Vector3 object.
-- `sum(point_1, point_2) -> Point`: Computes the sum of two points.
-- `diff(point_1, point_2) -> Point`: Computes the difference between two points.
-- `rotate_XY(point_1, beta, dz) -> Point`: Rotates the point about the Z-axis by a given angle.
-- `product(number, point_1) -> Point`: Scales the point by a given factor.
-- `intersect(point_1, point_2) -> int`: Checks if two points intersect.
-- `to_matrix(self) -> list`: Converts the point to a list.
-- `from_matrix(self) -> Point`: Converts a list to a Point object.
+- `distance(point_1: Point, point_2: Point) -> float`: Computes the Euclidean distance between two points.
+- `calculate_distance(points: list(Point)) -> float`: Calculates distances between points in a list.
+- `difference(point_1: Point, point_2: Point) -> Vector3`: Computes the difference between two points as a Vector3 object.
+- `translate(point: Point, vector: Vector3) -> Point`: Translates the point by a given vector.
+- `origin(point_1: Point, point_2: Point) -> Point`: Computes the midpoint between two points.
+- `point_2D_to_3D(point_2D: Point2D) -> Point`: Converts a 2D point to a 3D point with zero z-coordinate.
+- `to_vector(point: Point) -> Vector3`: Converts the point to a Vector3 object.
+- `sum(point_1: Point, point_2: Point) -> Point`: Computes the sum of two points.
+- `diff(point_1: Point, point_2: Point) -> Point`: Computes the difference between two points.
+- `rotate_XY(point: Point, beta: float, dz: float) -> Point`: Rotates the point about the Z-axis by a given angle.
+- `product(number: float, point: Point) -> Point`: Scales the point by a given factor.
+- `intersect(point_1: Point, point_2: Point) -> int`: Checks if two points intersect.
+- `to_matrix(point: Point) -> list`: Converts the point to a list.
+- `from_matrix(list: [x,y,z]) -> Point`: Converts a list to a Point object.
 
 ### `__str__(self) -> str`
 
@@ -325,7 +325,7 @@ output = Point.intersect(point_1, point_2)
 
 ---
 
-#### `to_matrix(self) -> list`
+#### `to_matrix(point) -> list`
 
 Converts the point to a list.
 
@@ -342,7 +342,7 @@ output = Point.to_matrix(point_1)
 
 ---
 
-#### `from_matrix(self) -> Point`
+#### `from_matrix(list: [x,y,z]) -> Point`
 
 Converts a list to a Point object.
 
