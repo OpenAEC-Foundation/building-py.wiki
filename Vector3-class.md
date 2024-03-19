@@ -34,6 +34,13 @@ Converts the vector to its string representation.
 Returns:
 (str): String representation of the vector.
 
+#### Example usage:
+
+```python
+output = Vector3(0, 1, 2)
+# Vector3(X = 0.000, Y = 1.000, Z = 2.000)
+```
+
 ---
 
 #### `sum(vector_1: Vector3, vector_2: Vector3) -> Vector3`
