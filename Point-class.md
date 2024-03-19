@@ -260,12 +260,12 @@ output = Point.diff(point_1, point_2)
 
 ---
 
-#### `rotate_XY(point_1, beta, dz) -> Point`
+#### `rotate_XY(point, beta, dz) -> Point`
 
 Rotates the point about the Z-axis by a given angle.
 
 #### Parameters:
-- `point_1` (Point): Point to be rotated.
+- `point` (Point): Point to be rotated.
 - `beta` (float): Angle of rotation in degrees.
 - `dz` (float): Offset in the z-coordinate.
 
@@ -275,18 +275,20 @@ Returns:
 #### Example usage:
 
 ```python
-
+point_1 = Point(19, 30, 12.3)
+output = Point.rotate_XY(point_1, 90, 12)
+# Point(X = -30.000, Y = 19.000, Z = 24.300)
 ```
 
 ---
 
-#### `product(number, point_1) -> Point`
+#### `product(number, point) -> Point`
 
 Scales the point by a given factor.
 
 #### Parameters:
 - `number` (float): Scaling factor.
-- `point_1` (Point): Point to be scaled.
+- `point` (Point): Point to be scaled.
 
 Returns:
 (Point): Scaled point.
@@ -294,7 +296,9 @@ Returns:
 #### Example usage:
 
 ```python
-
+point_1 = Point(9, 20, 10)
+output = Point.product(12, point_1)
+# Point(X = 108.000, Y = 240.000, Z = 120.000)
 ```
 
 ---
@@ -308,12 +312,15 @@ Checks if two points intersect.
 - `point_2` (Point): Second point.
 
 Returns:
-(int): 1 if points intersect, 0 otherwise.
+(int): True if points intersect, False otherwise.
 
 #### Example usage:
 
 ```python
-
+point_1 = Point(23, 1, 23)
+point_2 = Point(93, 0, -19)
+output = Point.intersect(point_1, point_2)
+# False
 ```
 
 ---
@@ -328,7 +335,9 @@ Returns:
 #### Example usage:
 
 ```python
-
+point_1 = Point(23, 1, 23)
+output = Point.to_matrix(point_1)
+# [23.0, 1.0, 23.0]
 ```
 
 ---
@@ -343,5 +352,7 @@ Returns:
 #### Example usage:
 
 ```python
-
+point_1 = [19, 30, 12.3]
+output = Point.from_matrix(point_1)
+# Point(X = 19.000, Y = 30.000, Z = 12.300)
 ```
