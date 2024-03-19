@@ -12,7 +12,7 @@ Initializes a new Vector3 instance with the given x, y, and z coordinates.
 
 ---
 
-## Methods
+### Methods
 
 - `__str__(self) -> str`: Converts the vector to its string representation.
 - `sum(vector_1: Vector3, vector_2: Vector3) -> Vector3`: Adds two vectors element-wise.
