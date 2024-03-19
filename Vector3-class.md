@@ -14,6 +14,7 @@ Initializes a new Vector3 instance with the given x, y, and z coordinates.
 
 ## Methods
 
+- `__str__(self) -> str`: Converts the vector to its string representation.
 - `sum(vector_1: Vector3, vector_2: Vector3) -> Vector3`: Adds two vectors element-wise.
 - `diff(vector_1: Vector3, vector_2: Vector3) -> Vector3`: Subtracts two vectors element-wise.
 - `scale(vector: Vector3, scale_factor: float) -> Vector3`: Scales a vector by a given factor.
@@ -21,9 +22,19 @@ Initializes a new Vector3 instance with the given x, y, and z coordinates.
 - `cross_product(vector_1: Vector3, vector_2: Vector3) -> Vector3`: Computes the cross product of two vectors.
 - `normalize(vector: Vector3) -> Vector3`: Normalizes a vector (converts it to a unit vector).
 - `angle_between(vector_1: Vector3, vector_2: Vector3) -> float`: Computes the angle between two vectors in degrees.
-- `__str__(self) -> str`: Converts the vector to its string representation.
 
 ### Documentation
+
+---
+
+#### `__str__(self) -> str`
+
+Converts the vector to its string representation.
+
+Returns:
+(str): String representation of the vector.
+
+---
 
 #### `sum(vector_1: Vector3, vector_2: Vector3) -> Vector3`
 
@@ -173,19 +184,4 @@ vector_1 = Vector3(19, 18, 17)
 vector_2 = Vector3(8, 17, 1)
 output = Vector3.angle_between(vector_1, vector_2)
 # 36.0081962646058
-```
-
----
-
-#### `__str__(self) -> str`
-
-Converts the vector to its string representation.
-
-Returns:
-(str): String representation of the vector.
-
-#### Example usage:
-
-```python
-
 ```
