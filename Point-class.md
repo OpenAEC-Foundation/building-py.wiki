@@ -10,6 +10,8 @@ Initializes a new Point instance with the given x, y, and z coordinates.
 - `y` (float): Y-coordinate of the point.
 - `z` (float): Z-coordinate of the point.
 
+---
+
 ### Methods
 
 - `__str__(self) -> str`: Converts the point to its string representation.
