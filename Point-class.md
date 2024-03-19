@@ -37,6 +37,13 @@ Converts the point to its string representation.
 Returns:
 (str): String representation of the point.
 
+#### Example usage:
+
+```python
+output = Point(0, 1, 2)
+# Point(X = 0.000, Y = 1.000, Z = 2.000)
+```
+
 ---
 
 #### `serialize()`
