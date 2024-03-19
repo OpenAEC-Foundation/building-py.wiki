@@ -30,7 +30,11 @@ Initializes a new Point instance with the given x, y, and z coordinates.
 - `to_matrix(point: Point) -> list`: Converts the point to a list.
 - `from_matrix(list: [x,y,z]) -> Point`: Converts a list to a Point object.
 
-### `__str__(self) -> str`
+### Documentation
+
+---
+
+#### `__str__(self) -> str`
 
 Converts the point to its string representation.
 
