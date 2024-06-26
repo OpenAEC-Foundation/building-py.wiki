@@ -10,3 +10,5 @@ we are using PEP guidelines:
 
 - class names are PasCalCased.
 - other (method, function, file, folder, variable) names are snake_cased.
+
+all classes derive from serializable
