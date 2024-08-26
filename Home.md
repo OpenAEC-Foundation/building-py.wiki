@@ -17,3 +17,6 @@ math follows conventions found on wikipedia:
 - matrixes and points multiply from right to left (matrix-last * matrix-first, matrix * point-first)
 
 all classes derive from serializable
+
+we don't check types at run time (using isinstance) but rather use try/catch as much as possible.
+we denote types as much as possible.
