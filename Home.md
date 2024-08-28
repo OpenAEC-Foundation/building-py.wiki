@@ -11,6 +11,9 @@ we are using PEP guidelines:
 - class names are PasCalCased.
 - other (method, function, file, folder, variable) names are snake_cased.
 
+module structure:
+geometry contains all geometric classes that are mathematical concepts.
+
 to use a class's own type, we use Self (typing.Self)
 math follows conventions found on wikipedia:
 - rotation is counter-clockwise, PI * 2 is a full rotation.
