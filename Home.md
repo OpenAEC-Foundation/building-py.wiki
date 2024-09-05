@@ -14,7 +14,7 @@ we are using PEP guidelines:
 module structure:
 geometry contains all geometric classes that aren't mathematical concepts, like pointclouds.
 abstract contains concept classes.
-packages and exchange contain extrenal libraries, we don't include any files from there in the default buildingpy.py
+exchange contains extrenal libraries, we don't include any files from there in the default buildingpy.py
 
 to use a class's own type, we use Self (typing.Self)
 math follows conventions found on wikipedia:
