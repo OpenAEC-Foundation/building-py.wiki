@@ -26,4 +26,8 @@ all classes derive from serializable
 we don't check types at run time (using isinstance) but rather use try/catch as much as possible.
 we denote types as much as possible.
 
-static constructors start with by_ , just like in dynamo.
+we use names from dynamo in python format, so PolyCurve.ByPoints becomes PolyCurve.by_points.
+
+### properties
+properties don't have 'get' in front of them.
+does the property not modify the object and doesn't take arguments? then it's marked with @property
