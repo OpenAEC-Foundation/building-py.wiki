@@ -25,3 +25,5 @@ all classes derive from serializable
 
 we don't check types at run time (using isinstance) but rather use try/catch as much as possible.
 we denote types as much as possible.
+
+static constructors start with by_ , just like in dynamo.
