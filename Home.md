@@ -29,6 +29,7 @@ we don't use import *
 that way, we can import circularly when needed.
 
 we use names from dynamo in python format, so PolyCurve.ByPoints becomes PolyCurve.by_points.
+when there are operators available though, we prefer to use operators.
 
 ### properties
 properties don't have 'get' in front of them.
