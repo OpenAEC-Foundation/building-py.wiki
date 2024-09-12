@@ -17,6 +17,8 @@ abstract contains concept classes.
 exchange contains extrenal libraries, we don't include any files from there in the default buildingpy.py
 
 to use a class's own type, we use Self (typing.Self)
+
+### Math conventions
 math follows conventions found on wikipedia:
 - rotation is counter-clockwise, PI * 2 is a full rotation. polygon winding order is counter-clockwise.
 - matrixes and points multiply from right to left (matrix-last * matrix-first, matrix * point-first)
