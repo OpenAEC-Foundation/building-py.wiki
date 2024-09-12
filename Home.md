@@ -23,6 +23,7 @@ math follows conventions found on wikipedia:
 - rotation is counter-clockwise, PI * 2 is a full rotation. polygon winding order is counter-clockwise.
 - matrixes and points multiply from right to left (matrix-last * matrix-first, matrix * point-first)
 - we're following the right hand rule for things like axes and the cross product.
+- color components are ordered in r, g, b, a order.
 
 all classes derive from serializable
 
