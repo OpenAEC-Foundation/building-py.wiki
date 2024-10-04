@@ -25,6 +25,10 @@ math follows conventions found on wikipedia:
 - we're following the right hand rule for things like axes and the cross product.
 - color components are ordered in r, g, b, a order.
 
+arrays are x - minor, y - major, z - even more major etc.
+
+2D vectors use X, Y
+
 all classes derive from serializable
 
 we don't check types at run time (using isinstance) but rather use try/catch as much as possible.
