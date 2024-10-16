@@ -24,6 +24,8 @@ math follows conventions found on wikipedia:
 - matrixes and points multiply from right to left (matrix-last * matrix-first, matrix * point-first)
 - we're following the right hand rule for things like axes and the cross product.
 - color components are ordered in r, g, b, a order.
+- statical moment takes y = 0 as origin, and multiplies area with the y coordinate of the centroid.
+transform objects to measure statical moment on other orientations.
 
 arrays are x - minor, y - major, z - even more major etc.
 
