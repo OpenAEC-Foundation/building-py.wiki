@@ -29,11 +29,11 @@ transform objects to measure statical moment on other orientations.
 
 arrays are x - minor, y - major, z - even more major etc.
 
-2D vectors use X, Y
+2D vectors use X, Y<br>
 
-+X = right
-+Y = up
-+Z = front
++X = right<br>
++Y = up<br>
++Z = front<br>
 
 all classes derive from serializable
 
