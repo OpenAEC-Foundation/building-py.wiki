@@ -31,6 +31,10 @@ arrays are x - minor, y - major, z - even more major etc.
 
 2D vectors use X, Y
 
++X = right
++Y = up
++Z = front
+
 all classes derive from serializable
 
 we don't check types at run time (using isinstance) but rather use try/catch as much as possible.
