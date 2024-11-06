@@ -21,6 +21,7 @@ to use a class's own type, we use Self (typing.Self)
 ### Math conventions
 math follows conventions found on wikipedia:
 - rotation is counter-clockwise, PI * 2 is a full rotation. polygon winding order is counter-clockwise
+- 2d rotation starts from x 1 y 0, so the angle of x 1 y 0 = 0 and the angle of x 0 y 1 = PI / 2
 - matrixes and points multiply from right to left (matrix-last * matrix-first, matrix * point-first)
 - we're following the right hand rule for things like axes and the cross product.
 - color components are ordered in r, g, b, a order.
