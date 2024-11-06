@@ -48,3 +48,6 @@ when there are operators available though, we prefer to use operators, but also 
 ### properties
 properties don't have 'get' in front of them.
 does the property not modify the object and doesn't take arguments? then it's marked with @property
+
+to search in code, use this filter:
+`BuildingPy*,*single_file.py,docs/usage*,Versie*,example,sandbox`
