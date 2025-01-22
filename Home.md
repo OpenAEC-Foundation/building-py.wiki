@@ -4,6 +4,9 @@ look on the right to see the documentation per class.
 
 go to [Setup](https://github.com/3BMLabs/building.py/wiki/Setup) to learn how to setup building py.
 
+to search in code, use this filter:
+`BuildingPy*,*single_file.py,docs/usage*,Versie*,example,sandbox`
+
 ## Conventions
 
 we are using PEP guidelines:
@@ -11,12 +14,18 @@ we are using PEP guidelines:
 - class names are PasCalCased.
 - other (method, function, file, folder, variable) names are snake_cased.
 
+every variable should have a functional name. so no 'a', 'b', 'i', 'j', 'k' or '_'
+
 module structure:
 geometry contains all geometric classes that aren't mathematical concepts, like pointclouds.
 abstract contains concept classes.
 exchange contains extrenal libraries, we don't include any files from there in the default buildingpy.py
 
 to use a class's own type, we use Self (typing.Self)
+
+### properties
+properties don't have 'get' in front of them.
+does the property not modify the object and doesn't take arguments? then it's marked with @property
 
 ### Math conventions
 math follows conventions found on wikipedia:
@@ -45,10 +54,3 @@ that way, we can import circularly when needed.
 
 we use names from dynamo in python format, so PolyCurve.ByPoints becomes PolyCurve.by_points.
 when there are operators available though, we prefer to use operators, but also provide named functions which just call these operators.
-
-### properties
-properties don't have 'get' in front of them.
-does the property not modify the object and doesn't take arguments? then it's marked with @property
-
-to search in code, use this filter:
-`BuildingPy*,*single_file.py,docs/usage*,Versie*,example,sandbox`
