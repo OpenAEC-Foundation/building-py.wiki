@@ -13,8 +13,11 @@ we are using PEP guidelines:
 
 - class names are PasCalCased.
 - other (method, function, file, folder, variable) names are snake_cased.
+- indentation is 4 spaces per indent.
 
 every variable should have a functional name. so no 'a', 'b', 'i', 'j', 'k' or '_'
+
+
 
 module structure:
 geometry contains all geometric classes that aren't mathematical concepts, like pointclouds.
