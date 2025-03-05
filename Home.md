@@ -36,6 +36,7 @@ math follows conventions found on wikipedia:
 - 2d rotation starts from x 1 y 0, so the angle of x 1 y 0 = 0 and the angle of x 0 y 1 = PI / 2
 - matrixes and points multiply from right to left (matrix-last * matrix-first, matrix * point-first)
 - we're following the right hand rule for things like axes and the cross product.
+- z axis = up, y axis = forward, x axis = right
 - color components are ordered in r, g, b, a order.
 - statical moment takes y = 0 as origin, and multiplies area with the y coordinate of the centroid.
 transform objects to measure statical moment on other orientations.
