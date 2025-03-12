@@ -11,7 +11,7 @@ to search in code, use this filter:
 
 we are using PEP guidelines:
 
-- class names are PasCalCased.
+- class names are PascalCased.
 - other (method, function, file, folder, variable) names are snake_cased.
 - indentation is 4 spaces per indent.
 
