@@ -17,7 +17,7 @@ we are using PEP guidelines:
 
 every variable should have a functional name. so no 'a', 'b', 'i', 'j', 'k' or '_'
 
-
+we won't use nodes, because they slow things down, are dangerous to use, and can be easily replaced by a checking function in exports. imports should work fine.
 
 module structure:
 geometry contains all geometric classes that aren't mathematical concepts, like pointclouds.
