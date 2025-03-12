@@ -31,7 +31,7 @@ properties don't have 'get' in front of them.
 does the property not modify the object and doesn't take arguments? then it's marked with @property
 
 ### Math conventions
-math follows conventions found on wikipedia:
+math follows the following conventions:
 - rotation is counter-clockwise, PI * 2 is a full rotation. polygon winding order is counter-clockwise
 - 2d rotation starts from x 1 y 0, so the angle of x 1 y 0 = 0 and the angle of x 0 y 1 = PI / 2
 - matrixes and points multiply from right to left (matrix-last * matrix-first, matrix * point-first)
