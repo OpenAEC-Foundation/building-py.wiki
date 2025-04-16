@@ -24,7 +24,7 @@ geometry contains all geometric classes that aren't mathematical concepts, like 
 abstract contains concept classes.
 exchange contains extrenal libraries, we don't include any files from there in the default buildingpy.py
 
-to use a class's own type, we use Self (typing.Self)
+to use a class's own type, we use the name of the class in single apostrofs (').
 
 ### properties
 properties don't have 'get' in front of them.
